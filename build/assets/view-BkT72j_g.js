@@ -1,0 +1,1 @@
+import{j as e}from"./ui-vendor-B6Jxy2my.js";import"./react-vendor-mdvdbyoz.js";const r=()=>e.jsx("div",{className:"flex min-h-screen items-center justify-center bg-gray-50",children:e.jsx("div",{className:"w-full max-w-md p-6",children:e.jsx("h2",{className:"mb-6 text-center text-3xl font-bold text-gray-900",children:"Login"})})});export{r as default};

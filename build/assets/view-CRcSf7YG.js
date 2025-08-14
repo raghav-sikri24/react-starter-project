@@ -1,0 +1,1 @@
+import{j as s}from"./ui-vendor-B6Jxy2my.js";import"./react-vendor-mdvdbyoz.js";const d=()=>s.jsxs("div",{className:"p-6",children:[s.jsx("h1",{className:"mb-6 text-2xl font-bold",children:"Dashboard"}),s.jsx("div",{className:"grid gap-6 md:grid-cols-2 lg:grid-cols-3"})]});export{d as default};
